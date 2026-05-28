@@ -1,0 +1,14 @@
+# Local development secrets — copy to `.dev.vars` (no extension, no .local).
+# wrangler dev picks these up automatically.
+#
+# For production, set these as Worker secrets:
+#   wrangler secret put POSTHAWK_API_KEY
+#   wrangler secret put POSTHAWK_FROM_EMAIL
+# Or in the Cloudflare dashboard: Workers & Pages → your-worker →
+# Settings → Variables and Secrets.
+
+# Get yours at https://app.posthawk.dev/dashboard/api-keys
+POSTHAWK_API_KEY=ck_live_xxx
+
+# Must be a domain you've verified in Posthawk (Settings → Domains).
+POSTHAWK_FROM_EMAIL="Acme <hello@yourdomain.com>"

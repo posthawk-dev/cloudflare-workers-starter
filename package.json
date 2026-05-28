@@ -1,0 +1,19 @@
+{
+  "name": "posthawk-cloudflare-workers-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Send transactional email from a Cloudflare Worker using the Posthawk SDK. Deploys to Cloudflare with one click.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "posthawk": "^0.5.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250528.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.0.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "posthawk-cf-worker-starter",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-05-28",
+  "observability": {
+    "enabled": true
+  },
+  // Secrets — set via `wrangler secret put POSTHAWK_API_KEY` (and again for
+  // POSTHAWK_FROM_EMAIL), or in the Cloudflare dashboard under
+  // Settings → Variables and Secrets. Local dev reads them from .dev.vars
+  // (see .dev.vars.example).
+  "vars": {}
+}
